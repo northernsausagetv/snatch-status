@@ -1,6 +1,6 @@
 {
-    "state":  "open",
-    "closesAt":  "",
+    "state":  "maintenance",
+    "closesAt":  "2026-12-31T15:38:49Z",
     "minimumVersion":  "0.3.0",
     "message":  ""
 }
